@@ -1,0 +1,10 @@
+# 의존성 폴더 제외
+node_modules/
+
+# 앱 실행 시 생성되는 로컬 데이터 파일 제외
+data/words.json
+data/mistakes.json
+
+# 운영체제 생성 파일 제외
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+  "name": "foreign-language-vocab-quiz",
+  "version": "1.0.0",
+  "description": "외국어 단어 암기 퀴즈 서비스",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
